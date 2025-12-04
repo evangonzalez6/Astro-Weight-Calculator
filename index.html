@@ -3,11 +3,72 @@
 
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Astro Weight Calculator</title>
+  <link rel="stylesheet" href="styles.css"/>
 </head>
 
 <body>
-  <!-- Write your markup here  -->
+  <div class="main-container">
+    <h1 class="title">Astro Weight Calculator</h1>
+
+    <section class="weight">
+
+      <input id="user-weight" type="text" placeholder="Weight (lbs)" />
+      <button id="calculate-button">Calculate</button>
+
+      <select id="planets" class="hidden-select">
+        <option value="">Select a planet</option>
+        <option value="Pluto">Pluto</option>
+        <option value="Neptune">Neptune</option>
+        <option value="Uranus">Uranus</option>
+        <option value="Saturn">Saturn</option>
+        <option value="Jupiter">Jupiter</option>
+        <option value="Mars">Mars</option>
+        <option value="Moon">Moon</option>
+        <option value="Earth">Earth</option>
+        <option value="Venus">Venus</option>
+        <option value="Mercury">Mercury</option>
+        <option value="Sun">Sun</option>
+      </select>
+      
+    </section>
+
+ 
+    
+    <div class="orbit-container">
+      <div class="orbit">
+        <p class="output" id="output"></p>
+        <div class="planet pluto" data-planet="Pluto"></div>
+        <div class="planet neptune" data-planet="Neptune"></div>
+        <div class="planet uranus" data-planet="Uranus"></div>
+        <div class="planet saturn" data-planet="Saturn"></div>
+        <div class="planet jupiter" data-planet="Jupiter"></div>
+        <div class="planet mars" data-planet="Mars"></div>
+        <div class="planet moon" data-planet="Moon"></div>
+        <div class="planet earth" data-planet="Earth"></div>
+        <div class="planet venus" data-planet="Venus"></div>
+        <div class="planet mercury" data-planet="Mercury"></div>
+        <div class="planet sun" data-planet="Sun"></div>
+      </div>
+    </div>
+      
+      
+    
+  
+    <section id="planet-info" class="planet-info">
+      <div class="planet-info-row">
+        <span class="label">Planet</span>
+        <span class="value" id="info-name">Earth</span>
+      </div>
+      <div class="planet-info-row">
+        <span class="label">Gravity</span>
+        <span class="value" id="info-gravity">1.00 × Earth</span>
+      </div>
+    </section>
+      
+  </div>  
+
 
   <script src="main.js" charset="utf-8"></script>
 </body>
